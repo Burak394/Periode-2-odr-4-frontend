@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="nl">
+    <head>
+        <meta charset="utf-8" />
+        <meta name="viewport" content="width=device-width, initial-scale=1" />
+        <title>Home - Hello Bootstrap</title>
+        <link
+            href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css"
+            rel="stylesheet"
+            integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB"
+            crossorigin="anonymous"
+        />
+        <link href="style.css" rel="stylesheet" />
+    </head>
+    <body class="page-home has-fixed-nav">
+        <!-- fixed-top: de navigatie blijft bovenaan hangen tijdens het scrollen -->
+        <nav class="navbar navbar-expand-lg fixed-top nav-dark">
+            <div class="container">
+                <button
+                    class="navbar-toggler"
+                    type="button"
+                    data-bs-toggle="collapse"
+                    data-bs-target="#navMenu"
+                    aria-controls="navMenu"
+                    aria-expanded="false"
+                    aria-label="Toggle navigation"
+                >
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+
+                <div class="collapse navbar-collapse" id="navMenu">
+                    <ul class="navbar-nav me-auto mb-2 mb-lg-0 d-flex align-items-center gap-3">
+                        <li class="nav-item">
+                            <a class="nav-link active" href="index.html" aria-current="page">Home</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="about.html">About</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="service.html">Service</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="contact.html">Contact</a>
+                        </li>
+                    </ul>
+
+                    <ul class="navbar-nav ms-auto mb-2 mb-lg-0 d-flex align-items-center gap-3">
+                        <li class="nav-item">
+                            <a class="nav-link" href="#">Register</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="#">Login</a>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+        </nav>
+
+        <!-- Hero banner met de card linksonder -->
+        <div class="hero position-relative">
+            <div class="hero-card position-absolute bottom-0 start-0 m-4 d-flex flex-column justify-content-center align-items-start gap-2">
+                <h2>Lorum Ipsum</h2>
+                <p>Dolor sit amet</p>
+                <button class="btn btn-primary">Action</button>
+            </div>
+        </div>
+
+        <section class="content-section">
+            <div class="container">
+                <div class="row">
+                    <div class="col-md-8">
+                        <h3>Scroll maar eens</h3>
+                        <p>
+                            Deze pagina is bewust langer gemaakt zodat je het gedrag van de navigatie kunt zien.
+                            Op deze homepagina staat de navigatie vast bovenaan (fixed-top). De hero banner
+                            neemt de volledige hoogte van het scherm in beslag en de donkere card staat met
+                            position-absolute linksonder in de banner.
+                        </p>
+                        <p>
+                            Bootstrap utility classes zoals position-relative, position-absolute, bottom-0 en
+                            start-0 bepalen waar de card staat. Met d-flex, flex-column en align-items-start
+                            staan de tekst en de knop netjes op elkaar uitgelijnd.
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="content-section">
+            <div class="container">
+                <div class="row">
+                    <div class="col-md-8 ms-md-auto">
+                        <h3>Eigen stijl</h3>
+                        <p>
+                            Alle kleuren komen uit style.css. Die stylesheet wordt na de Bootstrap stylesheet
+                            geladen, waardoor onze eigen kleuren de standaardkleuren van Bootstrap overschrijven.
+                            Bekijk ook de andere pagina's: daar staat de card op een andere plek en gedraagt de
+                            navigatie zich anders.
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <script
+            src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"
+            integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI"
+            crossorigin="anonymous"
+        ></script>
+    </body>
+</html>

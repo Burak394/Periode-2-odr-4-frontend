@@ -1,0 +1,241 @@
+/* =========================================================
+   Basisstijl. Dit bestand wordt NA Bootstrap geladen,
+   dus onze kleuren overschrijven de Bootstrap-kleuren.
+   ========================================================= */
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    margin: 0;
+    font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+}
+
+/* Extra ruimte onder een fixed-top navigatie, anders staat de hero er deels achter */
+.has-fixed-nav {
+    padding-top: 70px;
+}
+
+/* ---------- Hero banner ---------- */
+.hero {
+    height: 100vh;
+    width: 100%;
+    background-image: url("bg-image.jpg");
+    background-position: center center;
+    background-size: cover;
+}
+
+.hero-card {
+    padding: 1.5em;
+    max-width: 24rem;
+    border-radius: 0.35rem;
+    box-shadow: 0 0.75rem 2rem rgba(0, 0, 0, 0.3);
+}
+
+.hero-card h2 {
+    margin: 0;
+    font-size: 2rem;
+}
+
+.hero-card p {
+    margin: 0;
+}
+
+.hero-card .btn {
+    border: 0;
+    padding: 0.6em 1.5em;
+    font-weight: 600;
+}
+
+/* ---------- Extra inhoud zodat de pagina's scrollen ---------- */
+.content-section {
+    padding: 4rem 0;
+}
+
+.content-section + .content-section {
+    background-color: #eef1f4;
+}
+
+.content-section h3 {
+    margin-bottom: 1rem;
+}
+
+.content-section p {
+    line-height: 1.7;
+}
+
+/* ---------- Navigatie: gemeenschappelijk ---------- */
+.navbar {
+    min-height: 70px;
+}
+
+.nav-link {
+    font-weight: 500;
+    transition: opacity 0.2s ease, color 0.2s ease;
+}
+
+.nav-link:hover {
+    opacity: 0.75;
+}
+
+.nav-link.active {
+    font-weight: 700;
+    text-decoration: underline;
+    text-underline-offset: 0.4em;
+}
+
+/* Donkere navigatie: icoon en rand van de toggler ook licht maken */
+.nav-dark .navbar-toggler {
+    border-color: rgba(255, 255, 255, 0.6);
+}
+
+.nav-dark .navbar-toggler-icon {
+    filter: invert(1);
+}
+
+/* =========================================================
+   HOME: donkere nav (fixed-top), donkere card linksonder
+   ========================================================= */
+.page-home .navbar {
+    background-color: #1f2933;
+}
+
+.page-home .nav-link {
+    color: #f8f9fa;
+}
+
+.page-home .nav-link.active {
+    color: #ffb703;
+}
+
+.page-home .hero-card {
+    background-color: rgba(17, 24, 39, 0.88);
+    color: #ffffff;
+}
+
+.page-home .hero-card .btn {
+    background-color: #ffb703;
+    color: #111827;
+}
+
+.page-home .hero-card .btn:hover {
+    background-color: #ffc300;
+    color: #111827;
+}
+
+/* =========================================================
+   ABOUT: lichte nav (sticky-top), groene card rechtsboven
+   ========================================================= */
+.page-about .navbar {
+    background-color: #f8f9fa;
+    border-bottom: 4px solid #2a9d8f;
+}
+
+.page-about .nav-link {
+    color: #264653;
+}
+
+.page-about .nav-link.active {
+    color: #e76f51;
+}
+
+.page-about .hero {
+    background-position: left center;
+}
+
+.page-about .hero-card {
+    background-color: rgba(42, 157, 143, 0.94);
+    color: #ffffff;
+}
+
+.page-about .hero-card .btn {
+    background-color: #e76f51;
+    color: #ffffff;
+}
+
+.page-about .hero-card .btn:hover {
+    background-color: #f48c06;
+    color: #ffffff;
+}
+
+/* =========================================================
+   SERVICE: paarse nav (position-absolute), lichte card rechtsonder
+   ========================================================= */
+.page-service .navbar {
+    background-color: #5b21b6;
+}
+
+.page-service .nav-link {
+    color: #ffffff;
+}
+
+.page-service .nav-link.active {
+    color: #fde047;
+}
+
+.page-service .hero {
+    background-position: right center;
+}
+
+.page-service .hero-card {
+    background-color: rgba(255, 255, 255, 0.94);
+    color: #1f2933;
+}
+
+.page-service .hero-card .btn {
+    background-color: #6d28d9;
+    color: #ffffff;
+}
+
+.page-service .hero-card .btn:hover {
+    background-color: #7c3aed;
+    color: #ffffff;
+}
+
+/* =========================================================
+   CONTACT: donkere nav (fixed-top), card in het midden
+   ========================================================= */
+.page-contact .navbar {
+    background: linear-gradient(90deg, #0f172a, #1e3a8a);
+}
+
+.page-contact .nav-link {
+    color: #e2e8f0;
+}
+
+.page-contact .nav-link.active {
+    color: #38bdf8;
+}
+
+.page-contact .hero {
+    background-position: center bottom;
+}
+
+.page-contact .hero-card {
+    width: min(90%, 24rem);
+    background-color: rgba(15, 23, 42, 0.85);
+    color: #f8fafc;
+}
+
+.page-contact .hero-card .btn {
+    background-color: #38bdf8;
+    color: #0f172a;
+}
+
+.page-contact .hero-card .btn:hover {
+    background-color: #7dd3fc;
+    color: #0f172a;
+}
+
+/* ---------- Kleinere schermen ---------- */
+@media (max-width: 576px) {
+    .hero-card {
+        max-width: 18rem;
+        padding: 1rem;
+    }
+
+    .hero-card h2 {
+        font-size: 1.5rem;
+    }
+}

@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="nl">
+    <head>
+        <meta charset="utf-8" />
+        <meta name="viewport" content="width=device-width, initial-scale=1" />
+        <title>Service - Hello Bootstrap</title>
+        <link
+            href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css"
+            rel="stylesheet"
+            integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB"
+            crossorigin="anonymous"
+        />
+        <link href="style.css" rel="stylesheet" />
+    </head>
+    <body class="page-service">
+        <!-- position-absolute: de navigatie staat boven de banner en scrollt met de pagina mee weg -->
+        <nav class="navbar navbar-expand-lg position-absolute top-0 start-0 w-100 nav-dark">
+            <div class="container">
+                <button
+                    class="navbar-toggler"
+                    type="button"
+                    data-bs-toggle="collapse"
+                    data-bs-target="#navMenu"
+                    aria-controls="navMenu"
+                    aria-expanded="false"
+                    aria-label="Toggle navigation"
+                >
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+
+                <div class="collapse navbar-collapse" id="navMenu">
+                    <ul class="navbar-nav me-auto mb-2 mb-lg-0 d-flex align-items-center gap-3">
+                        <li class="nav-item">
+                            <a class="nav-link" href="index.html">Home</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="about.html">About</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link active" href="service.html" aria-current="page">Service</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="contact.html">Contact</a>
+                        </li>
+                    </ul>
+
+                    <ul class="navbar-nav ms-auto mb-2 mb-lg-0 d-flex align-items-center gap-3">
+                        <li class="nav-item">
+                            <a class="nav-link" href="#">Register</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="#">Login</a>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+        </nav>
+
+        <!-- Hero banner met de card rechtsonder -->
+        <div class="hero position-relative">
+            <div class="hero-card position-absolute bottom-0 end-0 m-4 d-flex flex-column justify-content-center align-items-end gap-2 text-end">
+                <h2>Lorum Ipsum</h2>
+                <p>Dolor sit amet</p>
+                <button class="btn btn-primary">Action</button>
+            </div>
+        </div>
+
+        <section class="content-section">
+            <div class="container">
+                <div class="row">
+                    <div class="col-md-8">
+                        <h3>Onze service</h3>
+                        <p>
+                            Op de servicepagina staat de card rechtsonder: position-absolute met bottom-0 en
+                            end-0. De card is hier juist licht van kleur, zodat hij duidelijk afsteekt tegen de
+                            donkere foto. De knop heeft een paarse kleur gekregen via onze eigen stylesheet.
+                        </p>
+                        <p>
+                            De navigatie heeft position-absolute in plaats van fixed of sticky. Daardoor blijft
+                            hij niet hangen, maar verdwijnt hij zodra je naar beneden scrollt. Vergelijk dit eens
+                            met de homepagina en de aboutpagina.
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="content-section">
+            <div class="container">
+                <div class="row">
+                    <div class="col-md-8 ms-md-auto">
+                        <h3>Wat we doen</h3>
+                        <p>
+                            Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu
+                            fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt in culpa
+                            qui officia deserunt mollit anim id est laborum.
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <script
+            src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"
+            integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI"
+            crossorigin="anonymous"
+        ></script>
+    </body>
+</html>

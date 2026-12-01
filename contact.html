@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="nl">
+    <head>
+        <meta charset="utf-8" />
+        <meta name="viewport" content="width=device-width, initial-scale=1" />
+        <title>Contact - Hello Bootstrap</title>
+        <link
+            href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css"
+            rel="stylesheet"
+            integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB"
+            crossorigin="anonymous"
+        />
+        <link href="style.css" rel="stylesheet" />
+    </head>
+    <body class="page-contact has-fixed-nav">
+        <!-- fixed-top: net als op de homepagina blijft de nav hangen, maar hier zijn de links gecentreerd -->
+        <nav class="navbar navbar-expand-lg fixed-top nav-dark">
+            <div class="container">
+                <button
+                    class="navbar-toggler"
+                    type="button"
+                    data-bs-toggle="collapse"
+                    data-bs-target="#navMenu"
+                    aria-controls="navMenu"
+                    aria-expanded="false"
+                    aria-label="Toggle navigation"
+                >
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+
+                <div class="collapse navbar-collapse" id="navMenu">
+                    <ul class="navbar-nav mb-2 mb-lg-0 d-flex flex-wrap justify-content-center align-items-center gap-4 w-100">
+                        <li class="nav-item">
+                            <a class="nav-link" href="index.html">Home</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="about.html">About</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="service.html">Service</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link active" href="contact.html" aria-current="page">Contact</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="#">Register</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="#">Login</a>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+        </nav>
+
+        <!-- Hero banner met de card precies in het midden -->
+        <div class="hero position-relative">
+            <div class="hero-card position-absolute top-50 start-50 translate-middle d-flex flex-column justify-content-center align-items-center gap-2 text-center">
+                <h2>Lorum Ipsum</h2>
+                <p>Dolor sit amet</p>
+                <button class="btn btn-primary">Action</button>
+            </div>
+        </div>
+
+        <section class="content-section">
+            <div class="container">
+                <div class="row">
+                    <div class="col-md-8 mx-auto text-center">
+                        <h3>Neem contact op</h3>
+                        <p>
+                            Op deze contactpagina staat de card midden in de banner. Daarvoor gebruiken we
+                            top-50 en start-50, aangevuld met translate-middle. Zonder die translate-class zou de
+                            linkerbovenhoek van de card in het midden staan in plaats van de card zelf.
+                        </p>
+                        <p>
+                            De navigatielinks zijn hier met flex utility classes gecentreerd:
+                            d-flex, justify-content-center en align-items-center. De knop is blauw en de card
+                            donker, allemaal ingesteld in style.css.
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="content-section">
+            <div class="container">
+                <div class="row">
+                    <div class="col-md-8">
+                        <h3>Bezoekadres</h3>
+                        <p>
+                            Sed ut perspiciatis unde omnis iste natus error sit voluptatem accusantium doloremque
+                            laudantium, totam rem aperiam, eaque ipsa quae ab illo inventore veritatis et quasi
+                            architecto beatae vitae dicta sunt explicabo.
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <script
+            src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"
+            integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI"
+            crossorigin="anonymous"
+        ></script>
+    </body>
+</html>
